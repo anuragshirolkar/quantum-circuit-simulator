@@ -3,7 +3,7 @@
     "immutable": "^4.2.2",
     "install": "^0.13.0",
     "mathjs": "^11.5.0",
-    "npm": "^9.4.0",
+    "npm": "^11.7.0",
     "ts-jest": "^29.0.5"
   },
   "devDependencies": {
